@@ -33,3 +33,8 @@ If you include a function `fun1` to the `udFunctions` property of the ExpEvaluat
 `ExpEvaluator.udFunctions["fun1"] = function(args){ return args[0] + args[2]; };`
 
 then any expression, for example the expression `1+2+fun1(2,7)` will evaluate to `12` as `fun1(2,7)` will return the sum of the first and second argument.
+
+
+***
+### try-it-out.html
+This is a web page with an input text box where you can give an input string and try out the tokenize, postix conversion and evaluating functions. The contents of the page are self explanatory.
