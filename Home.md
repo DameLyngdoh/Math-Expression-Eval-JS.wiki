@@ -27,3 +27,9 @@ Except for the sub-expression token, all other tokens are regarded as native tok
 
 ### Sub-Expression
 A sub-expression is a function, of the form `f(a1,a2,....an)`, similar to function calls. The sub-expressions can behave similar to an operand, in that, their state tables are similar. After the tokens are generated, the method first performs evaluation of the sub-expressions and replaces all of them with actual numerical values (hence the sub-exp cannot return any non-number data type). These functions have to be declared in the `udFunctions` property of the object and the arguments will be passed as `[a1,a2,...,an]` (an array in the same order from left to right). For example, if a function _func_ is defined in the udFuncitons property and then it will call the function passing the parameters found in the string as expressions or operands recursively. The body of _func_ will have two arguments, passed to it as `[a1,a2]`.
+For example:
+If you include a function `fun1` to the `udFunctions` property of the ExpEvaluator object then you can access it as such:
+
+`ExpEvaluator.udFunctions["fun1"] = function(args){ return args[0] + args[2]; };`
+
+then any expression, for example the expression `1+2+fun1(2,7)` will evaluate to `12` as `fun1(2,7)` will return the sum of the first and second argument.
