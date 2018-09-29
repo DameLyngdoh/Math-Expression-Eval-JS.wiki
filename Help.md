@@ -38,3 +38,8 @@ then any expression, for example the expression `1+2+fun1(2,7)` will evaluate to
 ***
 ### try-it-out.html
 This is a web page with an input text box where you can give an input string and try out the tokenize, postix conversion and evaluating functions. The contents of the page are self explanatory.
+
+
+***
+## References
+[Infix to Postfix Conversion and Postfix evaluation](http://interactivepython.org/runestone/static/pythonds/BasicDS/InfixPrefixandPostfixExpressions.html)
